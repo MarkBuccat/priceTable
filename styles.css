@@ -1,0 +1,50 @@
+.pricing .card {
+    border: 1px solid rgba(0, 0, 0, 0.06);
+    border-radius: 12px;
+    transition: transform .18s ease, box-shadow .18s ease;
+}
+
+
+.pricing .card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+}
+
+
+.pricing .card.best {
+    background: linear-gradient(180deg, #fffaf6, #fff); 
+    border: none;
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.12);
+    transform: scale(1.02);
+
+}
+
+
+.best-badge {
+    top: -12px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #ff7a18;
+    color: white;
+    padding: .35rem .9rem;
+    border-radius: 999px;
+    font-weight: 600;
+    box-shadow: 0 6px 18px rgba(255, 122, 24, 0.18);
+}
+
+
+.price .display-4 {
+    font-weight: 700;
+    line-height: 1;
+}
+
+.pricing .card.best .btn {
+    background: #ff7a18;
+    color: #fff;
+    border: none;
+    box-shadow: 0 6px 18px rgba(255, 122, 24, 0.18);
+}
+
+.pricing .card.best .btn:hover {
+    filter: brightness(0.95);
+}
